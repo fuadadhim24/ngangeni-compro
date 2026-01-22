@@ -1,8 +1,17 @@
 import { GoogleGenAI } from "@google/genai";
 import { SYSTEM_INSTRUCTION } from "../constants";
 
-// Initialize Gemini Client with the recommended model for basic text tasks
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY || '' });
+// Fungsi pembantu untuk mengambil API Key dengan aman
+const getApiKey = (): string => {
+  try {
+    // Mencoba mengambil dari process.env (diinject oleh Vercel/Vite build)
+    return (typeof process !== 'undefined' && process.env && process.env.API_KEY) ? process.env.API_KEY : '';
+  } catch (e) {
+    return '';
+  }
+};
+
+const ai = new GoogleGenAI({ apiKey: getApiKey() });
 
 export const createChatSession = () => {
   return ai.chats.create({
