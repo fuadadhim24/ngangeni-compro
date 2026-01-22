@@ -1,6 +1,6 @@
 import { MenuItem } from './types';
 
-export const WA_NUMBER = "6281234567890"; // Ganti dengan nomor asli
+export const WA_NUMBER = "6281553248260";
 export const DEFAULT_WA_MESSAGE = "Halo, saya ingin memesan menu dari Mie Ngangeni.";
 
 export const MENU_ITEMS: MenuItem[] = [

@@ -1,10 +1,11 @@
 import React from 'react';
 import { SECTION_ID } from '../types';
 import { WA_NUMBER, DEFAULT_WA_MESSAGE } from '../constants';
-import { ArrowRight, Star } from 'lucide-react';
+import { ArrowRight, Star, ShoppingBag } from 'lucide-react';
 
 const Hero: React.FC = () => {
   const waLink = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(DEFAULT_WA_MESSAGE)}`;
+  const goFoodLink = "https://gofood.co.id/mojokerto/restaurant/warung-bakso-dan-mie-ngangeni-kemlagi-02717c29-a2da-4422-b5a7-a53b7d9c7d1f";
 
   return (
     <section 
@@ -24,32 +25,44 @@ const Hero: React.FC = () => {
             <h1 className="text-7xl md:text-9xl font-cursive text-yellow-400 text-outline leading-tight transform -rotate-3 p-2 inline-block">
               Ngangeni
             </h1>
-            <div className="flex flex-wrap gap-3 justify-center md:justify-start mt-2">
+            <div className="flex flex-wrap gap-3 justify-center md:justify-start mt-6">
               <span className="bg-white text-red-700 font-bold px-4 py-1 rounded-full text-sm md:text-base shadow-lg transform rotate-2">
-                #MiePedas
+                Mie Ayam
               </span>
               <span className="bg-yellow-400 text-red-800 font-bold px-4 py-1 rounded-full text-sm md:text-base shadow-lg transform -rotate-2">
-                #BaksoUrat
+                Mie Pedas
               </span>
               <span className="bg-white text-red-700 font-bold px-4 py-1 rounded-full text-sm md:text-base shadow-lg transform rotate-1">
-                #FrozenFood
+                Bakso Solo
+              </span>
+              <span className="bg-yellow-400 text-red-800 font-bold px-4 py-1 rounded-full text-sm md:text-base shadow-lg transform -rotate-1">
+                Dimsum
               </span>
             </div>
           </div>
           
           <p className="text-red-100 text-lg md:text-xl max-w-lg mx-auto md:mx-0 font-medium pt-4">
             "Rasanya bikin kangen, harganya bikin seneng." 
-            Nikmati sensasi mie ayam kampung dan bakso daging sapi asli.
+            Nikmati sensasi Mie Ayam dengan rasa otentik.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 pt-6 justify-center md:justify-start">
+            <a 
+              href={goFoodLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-white hover:bg-stone-100 text-red-700 px-8 py-4 rounded-full font-black text-xl transition-transform hover:scale-105 shadow-xl flex items-center justify-center gap-2 uppercase tracking-wide border-b-4 border-stone-200 active:border-b-0 active:translate-y-1"
+            >
+              Order GoFood
+              <ShoppingBag size={24} strokeWidth={3} />
+            </a>
             <a 
               href={waLink}
               target="_blank"
               rel="noopener noreferrer"
               className="bg-yellow-400 hover:bg-yellow-300 text-red-800 px-8 py-4 rounded-full font-black text-xl transition-transform hover:scale-105 shadow-xl flex items-center justify-center gap-2 uppercase tracking-wide border-b-4 border-yellow-600 active:border-b-0 active:translate-y-1"
             >
-              Pesan Sekarang
+              Chat WhatsApp
               <ArrowRight size={24} strokeWidth={3} />
             </a>
           </div>
@@ -75,9 +88,9 @@ const Hero: React.FC = () => {
              </div>
 
              {/* Review Badge */}
-             <div className="absolute top-10 -right-4 bg-yellow-400 p-3 rounded-full shadow-xl flex items-center gap-1 font-bold text-red-800 transform -rotate-6">
+             <div className="absolute top-10 -right-12 bg-yellow-400 p-3 rounded-full shadow-xl flex items-center gap-1 font-bold text-red-800 transform -rotate-6">
                 <Star size={20} className="fill-red-800" />
-                <span>4.8/5</span>
+                <span>5/5 di Google Map</span>
              </div>
            </div>
            

@@ -3,7 +3,6 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import ServiceInfo from './components/ServiceInfo';
 import MenuSection from './components/MenuSection';
-import FrozenSection from './components/FrozenSection';
 import AboutSection from './components/AboutSection';
 import Footer from './components/Footer';
 import AIChat from './components/AIChat';
@@ -15,9 +14,6 @@ function App() {
       <main>
         <Hero />
         <ServiceInfo />
-        <MenuSection />
-        <FrozenSection />
-        <AboutSection />
       </main>
       <Footer />
       <AIChat />
