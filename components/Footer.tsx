@@ -27,7 +27,7 @@ const Footer: React.FC = () => {
               <div className="flex items-start space-x-3 group">
                 <MapPin className="text-red-500 flex-shrink-0 mt-1 group-hover:text-yellow-400 transition-colors" size={20} />
                 <span className="text-sm group-hover:text-white transition-colors">
-                  Jl. Contoh No. 123, Kelurahan Ngangeni, Kota Kuliner
+                  Jl. Raya Kemlagi, Kemlagi Lor, Kemlagi, Kec. Kemlagi, Kabupaten Mojokerto, Jawa Timur 61353
                 </span>
               </div>
               <div className="flex items-center space-x-3 group">
@@ -39,8 +39,7 @@ const Footer: React.FC = () => {
               <div className="flex items-start space-x-3 group">
                 <Clock className="text-red-500 flex-shrink-0 mt-1 group-hover:text-yellow-400 transition-colors" size={20} />
                 <div className="text-sm group-hover:text-white transition-colors">
-                  <p>Senin - Jumat: 10:00 - 21:00</p>
-                  <p>Sabtu - Minggu: 09:00 - 22:00</p>
+                  <p>Senin - Minggu: 09:30 - 21:00</p>
                 </div>
               </div>
             </div>
