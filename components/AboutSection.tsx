@@ -43,7 +43,7 @@ const AboutSection: React.FC = () => {
               Lebih Dari Sekadar <br/> Semangkuk Mie
             </h2>
             <p className="text-stone-600 mb-6 leading-relaxed text-lg">
-              Warung Mie Ngangeni didirikan dengan satu tujuan sederhana: menghadirkan cita rasa <span className="font-bold text-red-600">Mie Ayam</span> dan <span className="font-bold text-red-600">Bakso Solo</span> yang otentik dan bikin kangen. Kami percaya bahwa makanan enak berawal dari bahan berkualitas.
+              Warung Mie Ngangeni didirikan dengan satu tujuan sederhana: menghadirkan cita rasa <span className="font-bold text-red-600">Mie Ayam</span> dengan rasa otentik yang bikin kangen. Kami percaya bahwa makanan enak berawal dari bahan berkualitas.
             </p>
             <p className="text-stone-600 mb-8 leading-relaxed">
               Setiap helai mie kami buat sendiri setiap pagi, dipadukan dengan bumbu rempah rahasia yang dimasak perlahan. Kenyamanan pelanggan adalah prioritas kami, menjadikan setiap kunjungan terasa seperti pulang ke rumah.
@@ -64,7 +64,7 @@ const AboutSection: React.FC = () => {
                 <span className="text-stone-500 text-sm font-medium uppercase tracking-wide">Porsi/Hari</span>
               </div>
                <div className="text-center">
-                <span className="block text-4xl font-black text-red-600 font-cursive">4.8</span>
+                <span className="block text-4xl font-black text-red-600 font-cursive">5.0</span>
                 <span className="text-stone-500 text-sm font-medium uppercase tracking-wide">Rating Google</span>
               </div>
             </div>
