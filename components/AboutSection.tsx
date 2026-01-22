@@ -12,7 +12,7 @@ const AboutSection: React.FC = () => {
 
   return (
     <section id={SECTION_ID.ABOUT} className="py-20 bg-white overflow-hidden">
-      <div className="container mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-16 items-center">
           <div className="order-2 md:order-1 relative">
             {/* Background Blob */}

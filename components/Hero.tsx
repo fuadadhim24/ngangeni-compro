@@ -15,7 +15,7 @@ const Hero: React.FC = () => {
       {/* Texture/Pattern overlay */}
       <div className="absolute inset-0 opacity-10" style={{ backgroundImage: 'radial-gradient(circle, #fff 1px, transparent 1px)', backgroundSize: '20px 20px' }}></div>
 
-      <div className="container mx-auto px-4 z-10 relative grid md:grid-cols-2 gap-12 items-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10 relative grid md:grid-cols-2 gap-12 items-center w-full">
         <div className="text-white space-y-6 animate-slideUp text-center md:text-left">
           {/* Banner Style Typography */}
           <div className="space-y-2">
@@ -69,7 +69,7 @@ const Hero: React.FC = () => {
         </div>
 
         {/* Hero Image */}
-        <div className="relative animate-float md:mt-0 mt-8">
+        <div className="relative animate-float md:mt-0 mt-8 flex justify-center md:justify-end">
            <div className="relative z-10 mx-auto max-w-sm md:max-w-md">
              {/* Circular Image Frame */}
              <div className="aspect-square rounded-full border-8 border-yellow-400 shadow-2xl overflow-hidden relative bg-red-800">

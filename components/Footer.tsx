@@ -6,7 +6,7 @@ import { WA_NUMBER } from '../constants';
 const Footer: React.FC = () => {
   return (
     <footer id={SECTION_ID.LOCATION} className="bg-stone-900 text-stone-300 pt-20 pb-10 border-t-8 border-red-600">
-      <div className="container mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           {/* Brand */}
           <div className="space-y-6">

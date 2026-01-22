@@ -17,7 +17,7 @@ const MenuSection: React.FC = () => {
 
   return (
     <section id={SECTION_ID.MENU} className="py-20 bg-stone-50 relative">
-      <div className="container mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <span className="text-red-600 font-bold tracking-wider uppercase text-sm bg-red-100 px-3 py-1 rounded-full">Menu Pilihan</span>
           <h2 className="text-4xl md:text-5xl font-bold text-stone-900 mt-3 mb-4 font-cursive">Favorit Pelanggan</h2>

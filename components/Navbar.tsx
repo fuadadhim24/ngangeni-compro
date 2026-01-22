@@ -28,7 +28,7 @@ const Navbar: React.FC = () => {
 
   return (
     <nav className={navClass}>
-      <div className="container mx-auto px-4 flex justify-between items-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
         <div 
           className="flex items-center space-x-2 cursor-pointer" 
           onClick={() => scrollTo(SECTION_ID.HOME)}
