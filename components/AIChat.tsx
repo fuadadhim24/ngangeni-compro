@@ -23,9 +23,16 @@ const AIChat: React.FC = () => {
   }, [messages]);
 
   const toggleChat = () => {
-    setIsOpen(!isOpen);
-    if (!chatSessionRef.current) {
-      chatSessionRef.current = createChatSession();
+    const nextState = !isOpen;
+    setIsOpen(nextState);
+    
+    // Lazy initialize session only when opening for the first time
+    if (nextState && !chatSessionRef.current) {
+      try {
+        chatSessionRef.current = createChatSession();
+      } catch (err) {
+        console.error("Failed to initialize chat session:", err);
+      }
     }
   };
 
@@ -50,6 +57,8 @@ const AIChat: React.FC = () => {
     } catch (error) {
       console.error('Chat error:', error);
       setMessages(prev => [...prev, { role: 'model', text: 'Waduh, koneksi ke dapur lagi terganggu. Tanya via WhatsApp aja ya?' }]);
+      // Reset ref so it tries to recreate next time if it was a transient error
+      chatSessionRef.current = null;
     } finally {
       setIsLoading(false);
     }

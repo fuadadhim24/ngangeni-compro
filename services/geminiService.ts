@@ -1,19 +1,11 @@
 import { GoogleGenAI } from "@google/genai";
 import { SYSTEM_INSTRUCTION } from "../constants";
 
-// Fungsi pembantu untuk mengambil API Key dengan aman
-const getApiKey = (): string => {
-  try {
-    // Mencoba mengambil dari process.env (diinject oleh Vercel/Vite build)
-    return (typeof process !== 'undefined' && process.env && process.env.API_KEY) ? process.env.API_KEY : '';
-  } catch (e) {
-    return '';
-  }
-};
-
-const ai = new GoogleGenAI({ apiKey: getApiKey() });
-
 export const createChatSession = () => {
+  // Always initialize directly with process.env.API_KEY as per guidelines.
+  // We do it inside the function to avoid top-level module initialization errors.
+  const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+  
   return ai.chats.create({
     model: 'gemini-3-flash-preview',
     config: {
