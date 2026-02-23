@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-ngangeni-red: #dc2626;
+    --color-ngangeni-yellow: #facc15;
+  }
+  body {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-cursive {
+    font-family: 'Pacifico', cursive;
+  }
+  .scroll-smooth {
+    scroll-behavior: smooth;
+  }
+  .text-outline {
+    text-shadow: 3px 3px 0px rgba(0,0,0,0.2);
+  }
+  .text-outline-white {
+    text-shadow: 2px 2px 0px white, -2px -2px 0px white, 2px -2px 0px white, -2px 2px 0px white;
+  }
+  .animate-float {
+    animation: float 5s ease-in-out infinite;
+  }
+  .animate-slideUp {
+    animation: slideUp 0.8s ease-out forwards;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

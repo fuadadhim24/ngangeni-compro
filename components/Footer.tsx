@@ -1,6 +1,6 @@
 import React from 'react';
 import { SECTION_ID } from '../types';
-import { MapPin, Phone, Instagram, Facebook, Clock } from 'lucide-react';
+import { MapPin, Phone, Instagram, Clock } from 'lucide-react';
 import { WA_NUMBER } from '../constants';
 
 const Footer: React.FC = () => {
@@ -15,8 +15,12 @@ const Footer: React.FC = () => {
               Tempat makan mie ayam dan bakso favorit keluarga. Rasa yang tak pernah berubah, selalu bikin kangen untuk kembali.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="bg-stone-800 p-2 rounded-lg hover:bg-red-600 hover:text-white transition-all"><Instagram size={20} /></a>
-              <a href="#" className="bg-stone-800 p-2 rounded-lg hover:bg-blue-600 hover:text-white transition-all"><Facebook size={20} /></a>
+              <a href="https://www.instagram.com/mienganeni.kemlagi?igsh=ejBjOHh4ZzJlbWw4" target="_blank" rel="noopener noreferrer" className="bg-stone-800 p-2 rounded-lg hover:bg-pink-600 hover:text-white transition-all"><Instagram size={20} /></a>
+              <a href="https://www.tiktok.com/@ngangeni.kemlagi?_r=1&_t=ZS-949ees0lYeL" target="_blank" rel="noopener noreferrer" className="bg-stone-800 p-2 rounded-lg hover:bg-black hover:text-white transition-all">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5v3a3 3 0 0 1-3-3v8a4 4 0 0 1-4-4z"></path>
+                </svg>
+              </a>
             </div>
           </div>
 
@@ -49,14 +53,14 @@ const Footer: React.FC = () => {
           <div className="space-y-6">
             <h4 className="text-lg font-bold text-white uppercase tracking-wider border-b border-stone-700 pb-2 inline-block">Lokasi Kami</h4>
             <div className="w-full h-40 bg-stone-800 rounded-xl overflow-hidden relative group border border-stone-700">
-              <img 
-                 src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=600&q=80" 
-                 alt="Map Preview" 
-                 className="w-full h-full object-cover opacity-50 group-hover:opacity-30 transition-opacity"
+              <img
+                src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=600&q=80"
+                alt="Map Preview"
+                className="w-full h-full object-cover opacity-50 group-hover:opacity-30 transition-opacity"
               />
-              <a 
-                href="https://share.google/Gi5EK513Ap27Uf931" 
-                target="_blank" 
+              <a
+                href="https://share.google/Gi5EK513Ap27Uf931"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="absolute inset-0 flex flex-col items-center justify-center text-white p-4 text-center"
               >
